@@ -50,6 +50,12 @@ export default async function ProjectDetailPage({
             </dt>
             <dd className="mt-1 text-sm text-slate-200">{project.status}</dd>
           </dl>
+          <Link
+            href={`/dashboard/projects/${project.id}/tasks`}
+            className="mt-4 inline-block rounded-lg bg-blue-600 px-4 py-2 text-white hover:bg-blue-700"
+          >
+            View Tasks
+          </Link>
         </section>
       </div>
     </section>
